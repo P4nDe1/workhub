@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,3 +22,189 @@
     <!-- Власні стилі кастомізації -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
+    <!-- Шапка сайту з адаптивним згортанням меню -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom" aria-label="Головна навігація">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4" href="index.html">WorkHub</a>
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainMenu"
+                        aria-controls="mainMenu"
+                        aria-expanded="false"
+                        aria-label="Перемкнути меню навігації">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#catalog">Вакансії</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#pricing">Тарифи</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#apply">Відгукнутися</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Головний банер (Hero Section) -->
+        <section class="py-5" id="hero">
+            <div class="container py-lg-4">
+                <p class="text-uppercase text-muted fw-semibold small mb-2">Платформа пошуку роботи</p>
+                <h1 class="display-5 fw-bold mb-3">Знайдіть роботу своєї мрії на WorkHub</h1>
+                <p class="lead text-muted mb-4 col-lg-7">
+                    Швидкий пошук актуальних вакансій для спеціалістів будь-якого рівня: віддалена робота та вакансії по всій Україні.
+                </p>
+                <a class="btn btn-primary btn-lg px-4" href="#catalog">Знайти роботу</a>
+            </div>
+        </section>
+        <!-- Каталог вакансій на 12-колонковій сітці -->
+        <section class="py-5" id="catalog">
+            <div class="container">
+                <h2 class="fw-bold mb-4">Гарячі вакансії</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column p-4">
+                                <img src="images/frontend-dev.png" alt="Логотип вакансії Frontend розробника" width="72" height="72" class="mb-3">
+                                <h3 class="card-title h5 fw-semibold">Frontend Developer (React)</h3>
+                                <p class="card-text text-muted">Розробка користувацьких інтерфейсів, робота зі стейт-менеджерами та адаптивна верстка за макетами з Figma.</p>
+                                <p class="fw-bold text-primary mb-3">Заробітна плата: 60 000 грн</p>
+                                <a href="#apply" class="btn btn-primary mt-auto">Відгукнутися</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column p-4">
+                                <img src="images/ui-ux-designer.png" alt="Логотип вакансії UI/UX дизайнера" width="72" height="72" class="mb-3">
+                                <h3 class="card-title h5 fw-semibold">UI/UX Designer</h3>
+                                <p class="card-text text-muted">Створення вайрфреймів, компонентних дизайн-систем, інтерактивних прототипів та проведення юзабіліті-тестування.</p>
+                                <p class="fw-bold text-primary mb-3">Заробітна плата: 48 000 грн</p>
+                                <a href="#apply" class="btn btn-primary mt-auto">Відгукнутися</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body d-flex flex-column p-4">
+                                <img src="images/project-manager.png" alt="Логотип вакансії проектного менеджера" width="72" height="72" class="mb-3">
+                                <h3 class="card-title h5 fw-semibold">Project Manager</h3>
+                                <p class="card-text text-muted">Планування спринтів у Jira, координація команди розробки та комунікація із замовниками.</p>
+                                <p class="fw-bold text-primary mb-3">Заробітна плата: 55 000 грн</p>
+                                <a href="#apply" class="btn btn-primary mt-auto">Відгукнутися</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Тарифи публікації -->
+        <section class="py-5" id="pricing">
+            <div class="container">
+                <h2 class="fw-bold mb-4">Тарифи на публікацію</h2>
+                <div class="table-responsive rounded-3 border bg-white">
+                    <table class="table table-hover align-middle mb-0 caption-top">
+                        <caption class="px-3 pt-3 text-muted">Вартість та умови розміщення оголошень для роботодавців</caption>
+                        <thead class="table-light">
+                            <tr>
+                                <th class="ps-3">Тарифний план</th>
+                                <th>Термін дії</th>
+                                <th class="pe-3">Вартість</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="ps-3">Базовий (1 вакансія)</td>
+                                <td>14 днів</td>
+                                <td class="pe-3">безкоштовно</td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">Стандарт (до 5 вакансій)</td>
+                                <td>30 днів</td>
+                                <td class="pe-3">450 грн</td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">Преміум (<abbr title="Топ у пошуку">ТОП</abbr> розміщення)</td>
+                                <td>30 днів</td>
+                                <td class="pe-3">1 200 грн</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <!-- Форма швидкого відгуку -->
+        <section class="py-5" id="apply">
+            <div class="container">
+                <h2 class="fw-bold mb-4">Швидкий відгук</h2>
+                <div class="card shadow-sm col-lg-8">
+                    <div class="card-body p-4">
+                        <form class="row g-3" action="#" method="post">
+                            <div class="col-md-6">
+                                <label for="candidate-name" class="form-label fw-medium">Ваше ім'я</label>
+                                <input type="text" class="form-control" id="candidate-name" name="candidate_name" placeholder="Олександр" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="candidate-phone" class="form-label fw-medium">Телефон</label>
+                                <input type="tel" class="form-control" id="candidate-phone" name="candidate_phone" placeholder="+380991234567" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="candidate-role" class="form-label fw-medium">Хто ви (спеціальність / посада)</label>
+                                <input type="text" class="form-control" id="candidate-role" name="candidate_role" placeholder="Наприклад: Frontend розробник" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="work-format" class="form-label fw-medium">Бажаний формат роботи</label>
+                                <select class="form-select" id="work-format" name="work_format">
+                                    <option value="remote">Віддалена робота</option>
+                                    <option value="office">Робота в офісі</option>
+                                    <option value="hybrid">Гібридний формат</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="candidate-letter" class="form-label fw-medium">Супровідний лист</label>
+                                <textarea class="form-control" id="candidate-letter" name="candidate_letter" rows="4" placeholder="Коротко про ваш досвід або посилання на резюме"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="agree-terms" required>
+                                    <label class="form-check-label" for="agree-terms">
+                                        Погоджуюся на обробку персональних даних
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary px-4">Надіслати відгук</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Підвал сайту -->
+    <footer class="bg-dark text-light py-4 mt-4">
+        <div class="container">
+            <div class="row g-2 align-items-center text-center text-md-start small">
+                <div class="col-md-4">
+                    &copy; 2026 WorkHub. Усі права захищено.
+                </div>
+                <div class="col-md-4 text-md-center">
+                    м. Чернігів, просп. Миру, 49
+                </div>
+                <div class="col-md-4 text-md-end">
+                    +38 (044) 000-00-00 &bull; support@workhub.ua
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Скрипти Bootstrap 5.3.3 для роботи згортання меню -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
