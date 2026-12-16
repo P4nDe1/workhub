@@ -1,0 +1,12 @@
+# Службові файли ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редактори та IDE
+.vscode/
+.idea/
+
+# Журнали та секрети
+*.log
+.env
